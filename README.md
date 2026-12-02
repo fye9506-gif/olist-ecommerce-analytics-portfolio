@@ -8,12 +8,31 @@ An end-to-end e-commerce data analysis project using **SQL and Power BI**, focus
 
 Explore the analysis through six dashboard pages:
 
-- Executive Summary
-- Sales & Categories Analytics
-- Customer Behavior & Retention
-- RFM Customer Segmentation
-- Seller Performance
-- Data Source & Methodology
+### Dashboard Preview
+
+#### 1. Data Source & Methodology
+
+![Data Source & Methodology](powerbi/dashboard_screenshots/01_data_source_methodology.png)
+
+#### 2. Executive Summary
+
+![Executive Summary](powerbi/dashboard_screenshots/02_executive_summary.png)
+
+#### 3. Sales & Categories Analytics
+
+![Sales & Categories Analytics](powerbi/dashboard_screenshots/03_sales_categories.png)
+
+#### 4. Customer Behavior & Retention
+
+![Customer Behavior & Retention](powerbi/dashboard_screenshots/04_customer_behavior_retention.png)
+
+#### 5. RFM Customer Segmentation
+
+![RFM Customer Segmentation](powerbi/dashboard_screenshots/05_rfm_segmentation.png)
+
+#### 6. Seller Performance
+
+![Seller Performance](powerbi/dashboard_screenshots/06_seller_performance.png)
 
 ## 1. Project Overview
 
